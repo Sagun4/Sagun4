@@ -15,12 +15,16 @@
 
 ### 🚀 About Me
 
+<img align="right" alt="Sagun Coding Terminal" width="370" src="./coding.gif" />
+
 - 🎓 **Computer Engineering** student at **Western Region Campus (IOE, WRC)**, Pokhara, Nepal
 - 💻 Building end-to-end full-stack web apps with **Next.js, TypeScript, Django & PostgreSQL**
 - 🌱 Currently exploring **Machine Learning** with **NumPy, Pandas, scikit-learn & PyTorch**
 - 💼 Open for **Internships**, **Junior SWE roles**, and select **Freelance** projects
 - 🌐 Portfolio & case studies: **[paudelsagun.com.np](https://www.paudelsagun.com.np)**
 - 📫 Reach me at **[sagunpaudel12@gmail.com](mailto:sagunpaudel12@gmail.com)**
+
+<br clear="both" />
 
 ---
 
