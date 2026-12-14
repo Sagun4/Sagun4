@@ -55,10 +55,8 @@
 
 | Project | Highlights | Stack | Links |
 | --- | --- | --- | --- |
-| **[ICRAFTCV](https://github.com/Sagun4/Resume-Builder)** | ATS-safe AI resume builder with deterministic 0–100 ATS scorer, Gemini writing & JD-keyword tools, Neon Realtime sync, and US Letter/A4 PDF export. | Next.js 16 · TypeScript · Drizzle · Neon · Hono · Gemini API | [Live](https://icraftcv.vercel.app/) · [Case Study](https://www.paudelsagun.com.np/projects/icraftcv) · [Code](https://github.com/Sagun4/Resume-Builder) |
 | **[Airnest (DjangoBnB)](https://github.com/Sagun4/Djangobnb)** | Decoupled vacation rental marketplace with atomic overlap-safe bookings, real-time WebSocket chat & toasts, Google OAuth, and host/admin dashboards. | Next.js 16 · Django 6 · DRF · Channels · Neon · Cloudinary | [Live](https://djangobnb-airnest.vercel.app/) · [Case Study](https://www.paudelsagun.com.np/projects/djangobnb) · [Code](https://github.com/Sagun4/Djangobnb) |
-| **[Projekts.](https://github.com/Sagun4/Projekts.)** | Curated website showcase & community voting platform with optimistic upvoting, URL-synced search & tags, submission studio, and moderation dashboard. | Next.js 16 · TypeScript · shadcn/ui · Clerk · Drizzle · Neon | [Live](https://projekts-web.vercel.app/) · [Case Study](https://www.paudelsagun.com.np/projects/projekts) · [Code](https://github.com/Sagun4/Projekts.) |
-| **[Sagun's Blog](https://github.com/Sagun4/Blog)** | Full-stack Django 6 publishing platform with multi-category discovery, full-text search, auth, comments, Pillow uploads, and a custom CRUD dashboard. | Python · Django 6 · Pillow · Bootstrap 4 · SQLite | [Live](https://saaagun.pythonanywhere.com/) · [Case Study](https://www.paudelsagun.com.np/projects/django-blog) · [Code](https://github.com/Sagun4/Blog) |
+| **[ICRAFTCV](https://github.com/Sagun4/Resume-Builder)** | ATS-safe AI resume builder with deterministic 0–100 ATS scorer, Gemini writing & JD-keyword tools, Neon Realtime sync, and US Letter/A4 PDF export. | Next.js 16 · TypeScript · Drizzle · Neon · Hono · Gemini API | [Live](https://icraftcv.vercel.app/) · [Case Study](https://www.paudelsagun.com.np/projects/icraftcv) · [Code](https://github.com/Sagun4/Resume-Builder) |
 
 ---
 
