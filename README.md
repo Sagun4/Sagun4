@@ -63,8 +63,8 @@
 <h3 align="center">📊 GitHub Stats</h3>
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Sagun4&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Sagun's GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sagun4&layout=compact&theme=tokyonight&hide_border=true" alt="Sagun's Top Languages" />
+  <img height="175" src="https://github-stats-extended.vercel.app/api?username=Sagun4&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Sagun's GitHub Stats" />
+  <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Sagun4&layout=compact&theme=tokyonight&hide_border=true" alt="Sagun's Top Languages" />
 </p>
 
 ---
